@@ -1,0 +1,3 @@
+<?php require_once __DIR__ . '/functions.php'; ?>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= e($pageTitle ?? 'Home') ?> | <?= e(SITE_NAME) ?></title><link rel="stylesheet" href="assets/style.css"></head><body>
+<header class="masthead"><div class="wrap top"><a class="brand" href="index.php"><span class="mark">US</span><span><?= e(SITE_NAME) ?><small>INDEPENDENT STUDENT NEWS PROJECT</small></span></a></div><nav class="wrap nav"><a href="index.php">Home</a><a href="about.php">About</a></nav></header><main class="wrap">
